@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>청년휴심 Web Guide</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- 내가 꾸민 css -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon.png">
+    <!-- 파비콘 -->
+</head>
+
+<body>
+    <div id="web_wrap">
+      <div class="web">
+        <div class="uiux"><img src="./img/web.jpg" alt="web_guide">
+        <img src="./img/mockup.jpg" alt="mockup"></div></div>
+    </div>
+    <button id="top_btn">TOP</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <!-- cdn 방식으로 들고온 제이쿼리 -->
+
+    <!-- top button 효과 -->
+    <script>
+  // 스크롤 시 버튼 보이기
+  const top_btn = document.getElementById('top_btn');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      top_btn.classList.add('show');
+    } else {
+      top_btn.classList.remove('show');
+    }
+  });
+
+  // 클릭 시 맨 위로 부드럽게 이동
+  top_btn.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+</script>
+<!-- top button 효과 -->
+</body>
+
+</html>
